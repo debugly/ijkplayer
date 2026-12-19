@@ -12,6 +12,7 @@
 - [x] 预编译出了 Android 平台的 ijkpalyer.arr，取代之前的三个 so
 - [x] 预编译出了 iOS 平台的 IJKMediaFramework.xcframework
 - [x] ABI 支持：armv7a arm64 x86 x86_64
+- [x] Android ARMv7（`armeabi-v7a`）已启用 HEVC（H.265）软件解码的 NEON 优化
 - [x] NDK 使用最新最稳定的 r27c
 - [x] 将依赖的 ffmpeg、openssl 等所有三方库编译成静态库
 - [x] openssl 升级到了最新 1.1.1w
@@ -33,7 +34,7 @@
 - android
   
   ```
-  https://github.com/debugly/ijkplayer/releases/download/k0.8.9-beta-260526101841/ijkplayer-cmake-release.aar
+  https://github.com/debugly/ijkplayer/releases/download/k0.8.9-beta-261219153849/ijkplayer-cmake-release.aar
   ```
   
   更多版本，查看 [Releases](https://github.com/debugly/ijkplayer/releases) 页面。
